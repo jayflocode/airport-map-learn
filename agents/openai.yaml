@@ -1,0 +1,4 @@
+interface:
+  display_name: "Airport Map Learn"
+  short_description: "Learn airport layouts for lifelike X-Plane corrections"
+  default_prompt: "Use $airport-map-learn to inspect the requested airport in Google Earth through five clarification levels and multiple angles, covering pavement, markings, parking and access, then verify any requested X-Plane 12 corrections with a final detailed sweep."

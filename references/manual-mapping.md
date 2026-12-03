@@ -1,0 +1,56 @@
+# Manual measurement and tracing
+
+Use this procedure to turn Google Earth inspection into geographically located airport geometry with the available interface. An API may automate access later; it is not a prerequisite for this workflow. Apply the parent skill's clarification levels, parking requirements, source choice and final sweep.
+
+## Establish the map reference
+
+Start with a settled, overhead, north-up view. Read paint in close-ups; use oblique views for spatial interpretation rather than plan measurements. Record imagery date where displayed, view orientation and the source of each measurement.
+
+Confirm what a coordinate readout represents before using it: cursor position, selected point, placemark or camera target. A saved navigation URL or camera distance does not establish a painted feature's coordinates or dimensions. Preserve latitude/longitude order, datum where specified, units, and original readout precision. Additional decimal places do not establish additional accuracy.
+
+Use identifiable ground-level points distributed across the work area: pavement corners, verified runway-end reference points, and clear junctions. Avoid roof corners, aircraft, shadows and vegetation as ground controls. Distinguish a runway pavement end from its usable runway end, threshold and any extension before matching a published coordinate.
+
+Use published airport coordinates and dimensions to check the reference where their physical definitions match the visible features. Keep published usable runway geometry separate from imagery-derived extra pavement. A mismatch calls for checking feature identity, datum and imagery alignment; do not stretch an image or move individual markings just to make conflicting references agree.
+
+## Obtain point positions and dimensions
+
+Prefer directly located points from the interface's supported coordinate, placemark or drawing tools. Inspect the actual UI and verify the selected point before recording coordinates. Export a path or polygon if the available interface supports it and the export preserves the required coordinates; verify the result against visible points. Do not assume a particular Earth version exposes an export or a point-coordinate tool.
+
+Use Earth's measurement tool to cross-check pavement widths, offsets and distances between identified points. Measure perpendicular to a route for width and along a defined path for path length. Record the selected endpoints. A scale bar is a local plausibility check, not sufficient georeferencing for the whole airport.
+
+For image-based tracing, use a fixed overhead capture with verified point coordinates tied to exact image pixels. Preserve original dimensions, crop origin, orientation and view identity. Fit an appropriate local pixel-to-map transformation in a metric coordinate system. An affine fit requires at least three non-collinear controls; use additional well-spread controls and separate check points rather than treating an exact minimal fit as validation. Do not use a flat-image fit for an oblique or visibly distorted view.
+
+Re-establish the transformation after panning, zooming, rotation, resizing or cropping changes its pixel reference. For overlapping captures, check shared ground points before joining traces. Directly located geographic vertices do not need a screenshot transformation.
+
+If the interface cannot provide trustworthy feature coordinates, record available dimensions and the specific missing positioning step. Do not label a camera-centered estimate or a visually guessed offset as a geographically located trace.
+
+## Trace physical features separately
+
+- Pavement: trace both edges, widening, fillets and access connections. Sample bends where curvature changes; do not substitute a uniform-width buffer or mirrored turn for a visible asymmetric shape. Record material boundaries separately from pavement boundaries.
+- Guidance: trace centerline branches, their joins and runway entry/exit paths independently of pavement edges. Preserve visible curve tangency and the route each branch serves.
+- Holding and transverse markings: locate endpoints and the full pattern across pavement, with the solid/dashed sides and approach direction recorded. Trace enhanced-centerline extents separately. Classify uncertain patterns before implementing them as runway holds.
+- Runway paint and extensions: locate the observed pattern while preserving published usable runway dimensions. Keep active, faded and unresolved markings distinct.
+- Parking and access: locate supported guides, stop/tie-down references, headings and taxi lanes. State which point defines a stand and the intended aircraft start reference; check access and aircraft footprint as required by the parent skill.
+
+Use enough vertices to retain visible shape at the source's useful detail. Avoid excessive precision or nodes that merely follow compression artifacts. Keep measured endpoints and curve constraints available when simplifying geometry.
+
+## Check accuracy before implementation
+
+Check reconstructed geometry against ground points that were not used to fit it. Record point errors in meters and the largest observed error; inspect whether error changes across the section. When available, use independent published controls to assess absolute placement. Checks against the same imagery establish internal alignment, not independent survey accuracy.
+
+Repeat a representative width or endpoint measurement to assess selection consistency. Consider image detail, coordinate-readout precision, control quality and alignment error when reporting uncertainty. A visually correct four-stripe pattern does not prove centimeter-level placement.
+
+Judge adequacy against the intended correction: uncertainty must be small enough to distinguish the proposed change. If it is comparable to the discrepancy, seek closer evidence or better controls and leave that placement unresolved. Do not invent a universal tolerance or claim survey accuracy.
+
+Overlay or replot traced geometry against the same reference where supported, identifying annotations as annotations. Check edges, endpoints, curves and cross-section widths. Trace continuous routes through section boundaries to find gaps, overlaps and mismatched joins. Keep source geometry review separate from simulator-rendering verification.
+
+Keep one compact feature record: section/feature ID; reference view and imagery date if known; physical interpretation; coordinate method and controls; vertices or geometry file; dimensions and orientation; uncertainty/check results; unresolved questions; implementation target; current evidence status. Reuse the existing section record rather than creating competing inventories.
+
+For scenery changes, compare implemented geometry and paint at matching close-up and overview scales in the actual loaded simulator. Link that evidence to the same feature record and preserve untested access or aircraft cases. Complete the parent skill's independent final airport-wide sweep.
+
+## Tool references
+
+- [Google Earth measurements](https://support.google.com/earth/answer/9010337?co=GENIE_PLATFORM%3DDesktop&hl=en): use overhead views; measurements have limitations around terrain and buildings.
+- [Imagery dates, altitude and coordinates](https://developers.google.com/maps/documentation/earth/imagery-dates-alt-coord): verify the meaning of available readouts in the interface being used.
+
+These instructions define a method to execute and verify, not evidence that any airport has already been measured.
