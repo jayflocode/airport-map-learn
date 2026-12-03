@@ -1,8 +1,8 @@
 ---
 name: airport-map-learn
 metadata:
-  version: "1"
-description: Inspect airport layouts in Google Earth from multiple angles and five clarification levels to support lifelike scenery corrections, especially in X-Plane 12. Cover pavement, markings, parking and access, with a final detailed visual sweep.
+  version: "2-candidate"
+description: Inspect and measure airport layouts in Google Earth Pro through five clarification levels and multiple angles to support accurate scenery corrections, especially in X-Plane 12. Cover pavement, markings, parking and access, with a final detailed visual sweep.
 ---
 
 # Airport Map Learn
@@ -11,15 +11,17 @@ Learn what physically exists at an airport from aerial imagery to support accura
 
 ## Start with the whole airport
 
-Open Google Earth and search for the requested airport by name or identifier. Confirm the result and establish an overhead, north-up view showing the entire airport: all runway ends, taxiways, aprons and building areas. This whole-airport overview precedes the five clarification levels.
+Use the **Google Earth Pro desktop application**. If the user has already opened the airport, inspect and reuse that view; otherwise search by name or identifier. Confirm the result and establish an overhead, north-up view showing the entire airport: all runway ends, taxiways, aprons and building areas. This whole-airport overview precedes the five clarification levels.
 
-Use **Google Earth** as the working visual source, including the detailed close-ups. User-supplied screenshots can establish both the target area and the expected detail.
+Use **Google Earth Pro** as the working visual source, including the detailed close-ups, native measurements and saved geographic drawings. Keep the current task explicit: skill testing, airport inspection or authorized simulator corrections. API development remains a separate task. User-supplied screenshots can establish both the target area and the expected detail.
 
 Inspect from different viewing angles. Keep an overhead view as the plan reference for tracing pavement and paint; rotate the heading and use oblique views to understand buildings, fixtures, obscured features and spatial relationships. Return to the overhead reference for measurements. Distances and widths measured directly from an oblique screenshot are distorted by perspective. Note heading/orientation so a rotated view is not mistaken for a different section.
 
 Create a section index from the overview, using geographic areas or identifiable runway ends, crossings, taxiway segments and apron/building areas. Keep the sections overlapping and tied to the overview so boundaries, connectors and small isolated pavement areas are covered.
 
-Save each useful view's location/link, orientation, visible footprint and scale or camera state. Confirm the camera has stopped moving and detailed imagery has loaded before judging a feature. A loading screen, blurred interim tile or dropped zoom click is not a completed clarification level. Resume from the saved section record after interruptions instead of restarting the investigation.
+Bookmark each airport's overview and useful section/detail views as part of the inspection. Give them stable airport/section/level names, preserve location, orientation, visible footprint and scale or camera state, and save a local KML/KMZ so they survive interruptions. Verify reopening on a representative view. Camera targets are navigation parameters, not measured feature coordinates. Confirm the camera has stopped moving and detailed imagery has loaded before judging a feature. A loading screen, blurred interim tile or dropped zoom click is not a completed clarification level. Resume from the saved section record after interruptions instead of restarting the investigation.
+
+Verify that navigation or a measurement command visibly changes the expected view or opens its tool before beginning a section. If inputs leave the app unchanged, follow the computer-control tool's recovery procedure and check for an owned dialog. Pro launched elevated from an installer can block normal control-tool input; after a bounded failed test, check that specific condition before trying more navigation methods. Normal relaunch restored input during the X07 trial. Do not change Windows security protections. After one fresh-session recovery still fails, preserve the exact next action and report the control failure. Do not keep sending unproductive inputs or interpret an unchanged capture as completed inspection.
 
 ## Five clarification levels
 
@@ -57,7 +59,7 @@ This inventory identifies categories to inspect, not features to add automatical
 
 Use real map locations, scale or measurements for placement. Preserve the visible geometry and relationships instead of replacing observed markings with generic offsets or automatically generated positions. Align imagery and simulator coordinates against multiple identifiable control points before interpreting a whole-image shift as multiple independent scenery errors. Published airport data can substantiate dimensions and identities; distinguish existing pavement from proposed work in plans.
 
-When producing an airport map or replacement scenery geometry, follow [Manual measurement and tracing](references/manual-mapping.md). Use the available Google Earth interface to obtain point coordinates and measurements, establish checked alignment, and trace actual feature shapes. This procedure requires no custom imagery API. A readable view establishes an observation; geographically located geometry with checked alignment establishes a trace.
+When producing an airport map or replacement scenery geometry, follow [Manual measurement and tracing](references/manual-mapping.md). Prefer Pro's geographic drawings and KML/KMZ export when verified in the running app; check coordinates and dimensions before relying on the export. Establish checked alignment and trace actual feature shapes. This procedure requires no custom imagery API. A readable view establishes an observation; geographically located geometry with checked alignment establishes a trace.
 
 When the feature is clear, use that evidence directly. Do not speculate that imagery is too old without a concrete discrepancy relevant to the task. Note a capture date if displayed, and investigate conflicting evidence when it affects the reconstruction. Do not equate a copyright or screenshot date with the photography date. Unreadable details remain unresolved rather than guessed.
 
@@ -75,11 +77,15 @@ Keep a compact section record containing the inspected area, clarification level
 
 Keep feature status distinct: observed, measured/traced, implemented and simulator-verified. Seeing a holding bar is not yet a measured replacement location. Record the reference, geometry and target scenery feature together so fixes can be reviewed. In X-Plane work, use appropriate geometry and WorldEditor validation and runtime checks, and report checks that remain outstanding.
 
+For skill refinement, preserve the previous version before editing. Record each change's demonstrated deficiency, intended improvement, test and remaining limitations in the airport trial/release record. Compare work on the same representative feature where possible: mapping error, completeness, UI actions and elapsed time. Reuse shared views and exported coordinates while retaining the required clarification coverage and independent final sweep. Release the next numbered version after the changed behavior is exercised successfully; keep an untested change as a candidate. Instruction-file validation alone does not establish mapping accuracy or faster operation.
+
+Develop standards during actual airport trials. Keep a compact standards register in the airport record: the problem, reusable rule, test evidence, status and remaining check. Distinguish a required working practice from evidence that its implementation is reliable. Move broadly useful, demonstrated lessons into this skill or its mapping reference; keep airport coordinates, local UI quirks and trial results in the airport record. Revisit a standard when later evidence exposes a deficiency. Handle routine refinements independently within the user's scope; bring changes that materially affect accuracy, scope or effort to the user.
+
 If the user requests scenery changes, use the observations to implement corrections, then compare the rebuilt airport with the same reference areas in the simulator at matching overview and close-up scales. Check every changed area and relevant joins. For X-Plane, distinguish actual airport geometry/paint from enhancement packages that change assets or appearance.
 
 ## Final detailed sweep before finishing
 
-After the implementation pass, make **one additional high-detail sweep of every airport section in Google Earth** before finalizing. Use closer, clearer views than the initial section overview, with Level 5 close-ups wherever needed to read markings. Cover both runway ends, runway exits and crossings, taxiway junctions, apron connections and joins between inspected sections. Recheck the marking inventory for omissions, misplaced bars, wrong solid/dashed orientation, broken guidance paths, duplicate lines and curves that miss pavement.
+After the implementation pass, make **one additional high-detail sweep of every airport section in Google Earth Pro** before finalizing. Use closer, clearer views than the initial section overview, with Level 5 close-ups wherever needed to read markings. Level 5 is not a zoom ceiling: continue closer and change angle when that resolves a sign, marking or fixture. Cover both runway ends, runway exits and crossings, taxiway junctions, apron connections and joins between inspected sections. Recheck the marking inventory for omissions, misplaced bars, wrong solid/dashed orientation, broken guidance paths, duplicate lines and curves that miss pavement.
 
 For scenery changes, compare this final reference sweep against the actual revised airport loaded in the simulator. Confirm that the intended package/version is active and reload or restart as needed so the comparison reflects the installed changes. Verify close-ups as well as the overall layout, and correct and recheck discrepancies found during the sweep. A check of one intersection does not complete the airport-wide review.
 

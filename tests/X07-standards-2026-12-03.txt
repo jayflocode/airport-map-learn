@@ -1,0 +1,68 @@
+AIRPORT MAP LEARN - STANDARDS DEVELOPED DURING X07 TESTING
+December 3, 2026, America/New_York
+Skill version: 2-candidate; Version 1 preserved.
+
+These are working practices developed from the Lake Wales trial. Evidence
+status describes the test completed, not airport-wide or survey validation.
+
+STD-01 - Save and reuse navigation
+Problem: repeated navigation and interruptions create rework.
+Practice: save named airport overview, section, clarification and useful detail
+views, including camera orientation; keep a local KML/KMZ outside Temporary
+Places. Keep camera targets separate from measured feature vertices.
+Evidence: X07-Pro-inspection-views.kml imported; overview, central C1-C5 and
+extra-close views opened and inspected. Evidence PNGs saved for those views.
+Status: demonstrated for the central trial. Oblique bookmark not yet inspected.
+
+STD-02 - Account for section coverage
+Problem: one close-up shows only part of its parent section.
+Practice: use an overlapping section index; record actual inspected footprints
+and outstanding gaps. Five zoom steps alone do not establish five-level coverage.
+Evidence: extra-close trial resolves west-central connector while other central
+features leave the frame. Whole-airport overview includes all four runway ends.
+Status: coverage requirement established; airport-wide execution incomplete.
+
+STD-03 - Preserve geographic measurements
+Problem: a readable screenshot does not locate a replacement feature.
+Practice: preserve named native geometry, endpoints, units and interpretation;
+check exported coordinate order and horizontal length; reopen a visible overlay.
+Evidence: X07-Pro-hold-sample-01.kmz contains two geographic endpoints.
+Pro measurement 9.74 m; WGS84 inverse calculation 9.7356316 m, agreeing after
+rounding. Check overlay retained coordinates exactly and reopened along the
+selected approach-side solid stripe. Screenshot: X07-Pro-hold-sample-round-trip.png.
+Status: export/length/visual reopening demonstrated for one selected stripe span.
+Remaining: independent repeated selection and independent ground controls.
+This span is not the complete holding pattern or a surveyed taxiway width.
+
+STD-04 - State evidence and uncertainty
+Problem: observation, measurement and implementation can be confused.
+Practice: keep observed, traced/measured, implemented and simulator-verified
+statuses distinct. Record imagery date only when confirmed, unreadable lettering
+as unresolved, and absolute alignment separately from same-image agreement.
+Evidence: sample has native geometry; photography date and sign lettering remain
+unconfirmed. No scenery implementation or new simulator check was performed.
+Status: applied in sample JSON; no positional accuracy tolerance established.
+
+STD-05 - Bound control recovery and retain the next action
+Problem: repeated ineffective input consumed effort without producing evidence.
+Practice: observe each result; diagnose a specific failure after bounded retries;
+preserve the next action instead of repeating commands. Consult app documentation.
+Evidence: elevated installer-launched Pro ignored inputs; normal relaunch restored
+search, navigation and drawing. Fresh Open dialog accepted its full local filename
+directly; unnecessary parent/dialog activation had failed. Save Place As worked.
+Status: recovery demonstrated on this host. UI details are local trial evidence,
+not universal scroll conventions or a reason to change security settings.
+
+STD-06 - Release demonstrated improvements
+Problem: more instructions do not prove better accuracy or efficiency.
+Practice: preserve the previous release; record deficiency, change, result and
+remaining tests. Promote versions only for benefits actually demonstrated.
+Evidence: Version 1 archive retained; Version 2 candidate has navigation, native
+export and same-image reopening evidence. No controlled before/after speed trial.
+Status: candidate retained while repeated selection/alignment checks are pending.
+
+Maintain these standards during continued testing. Transfer reusable lessons to
+the installed skill and retain airport-specific coordinates and results here.
+Next test: hide the verification overlay, independently reselect the same stripe
+endpoints, export them, compare endpoint separation and length, then check matching
+published runway reference points before accepting geometry for reconstruction.

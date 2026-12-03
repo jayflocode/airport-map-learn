@@ -1,10 +1,12 @@
 # Manual measurement and tracing
 
-Use this procedure to turn Google Earth inspection into geographically located airport geometry with the available interface. An API may automate access later; it is not a prerequisite for this workflow. Apply the parent skill's clarification levels, parking requirements, source choice and final sweep.
+Use this procedure to turn Google Earth Pro inspection into geographically located airport geometry with the desktop interface. An API may automate access later; it is not a prerequisite for this workflow. Apply the parent skill's clarification levels, parking requirements, source choice and final sweep.
 
 ## Establish the map reference
 
 Start with a settled, overhead, north-up view. Read paint in close-ups; use oblique views for spatial interpretation rather than plan measurements. Record imagery date where displayed, view orientation and the source of each measurement.
+
+For Pro navigation, use the visible zoom slider or the documented + / - keys after focusing the globe. N resets north-up orientation and U resets top-down tilt. Verify the camera result and imagery readiness after movement; instantaneous capture may precede the completed animation. Check the documented controls before repeatedly trying alternate input methods. Pro's [navigation shortcuts](https://support.google.com/earth/answer/148115?hl=en) and [drawing shortcuts](https://support.google.com/earth/answer/148114?hl=en) are the desktop references.
 
 Confirm what a coordinate readout represents before using it: cursor position, selected point, placemark or camera target. A saved navigation URL or camera distance does not establish a painted feature's coordinates or dimensions. Preserve latitude/longitude order, datum where specified, units, and original readout precision. Additional decimal places do not establish additional accuracy.
 
@@ -15,6 +17,10 @@ Use published airport coordinates and dimensions to check the reference where th
 ## Obtain point positions and dimensions
 
 Prefer directly located points from the interface's supported coordinate, placemark or drawing tools. Inspect the actual UI and verify the selected point before recording coordinates. Export a path or polygon if the available interface supports it and the export preserves the required coordinates; verify the result against visible points. Do not assume a particular Earth version exposes an export or a point-coordinate tool.
+
+In Pro, test a small native drawing and its saved KML/KMZ before choosing screenshot georeferencing. A verified geographic export can eliminate repeated pixel-to-coordinate reconstruction. Keep named section drawings together, save a local export explicitly and inspect its vertex coordinates and units. Use Save Place As for geometry; Save Image produces a different artifact. KML coordinate tuples use longitude, latitude, altitude; retain altitude mode and distinguish horizontal geometry from elevation. Reopen the saved geometry for a visual round-trip check, independently repeat a representative selection, and compare a computed length with Pro's measurement. A colored verification overlay should retain the original vertices exactly and be identified as an annotation. Precision in an exported tuple, or length agreement to the displayed rounding, does not establish ground accuracy. Establish these checks in the running installation before scaling the method.
+
+Save the mapping geometry separately from imagery. Pro's cache may retain previously loaded imagery, but it is not an explicit permanent offline airport dataset. Do not clear the cache during an inspection or claim offline coverage based only on an overview. Record which required close-ups actually loaded and preserve a local geometry export for interruption recovery.
 
 Use Earth's measurement tool to cross-check pavement widths, offsets and distances between identified points. Measure perpendicular to a route for width and along a defined path for path length. Record the selected endpoints. A scale bar is a local plausibility check, not sufficient georeferencing for the whole airport.
 
@@ -50,7 +56,9 @@ For scenery changes, compare implemented geometry and paint at matching close-up
 
 ## Tool references
 
-- [Google Earth measurements](https://support.google.com/earth/answer/9010337?co=GENIE_PLATFORM%3DDesktop&hl=en): use overhead views; measurements have limitations around terrain and buildings.
+- [Google Earth Pro measurements](https://support.google.com/earth/answer/148134?hl=en): measure and save paths and areas through the desktop ruler.
+- [Pro KML/KMZ export](https://developers.google.com/maps/documentation/earth/import-data): the desktop migration section describes Save Place As for Pro's Places.
+- [Pro cache and loading state](https://support.google.com/earth/answer/6246289?hl=en): distinguish stored imagery and incomplete streaming.
 - [Imagery dates, altitude and coordinates](https://developers.google.com/maps/documentation/earth/imagery-dates-alt-coord): verify the meaning of available readouts in the interface being used.
 
 These instructions define a method to execute and verify, not evidence that any airport has already been measured.
