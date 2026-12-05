@@ -1,0 +1,33 @@
+X07 refinement trial — December 4, 2026; version2-candidate
+
+Deficiency: prior parking counts/lighting checks missed the entire internal U
+guide and detailed parking paint. Staged work was also confused with installed
+work; generated pavement containment was insufficient evidence for placement.
+
+Changes exercised: inventory independent reference features (11 T patterns and
+the U guide), check 11 m x8.3 m representative footprints and guide wing corridor,
+separate observed/traced/built/installed/runtime states, compare built geometry
+against native coordinates, recheck both ends before correcting route alignment.
+
+Results: reference overlays caught a pavement edge traced as a centerline,
+several misplaced vertices, a start overlapping the observed FBO building and
+a systematic 2–3 m network registration shift. Corrections are staged in airport
+0.3.0 candidate. Native translation tested on withheld points in the east and at
+runway06 reduced errors to <0.2 m and about1 m respectively. No survey accuracy.
+Eleven east positions/23 paint features reconcile; small-GA footprints and U-guide
+corridor pass. Eleven holds cover pavement with correct dashed-side orientation.
+40 apt.dat lines have no complete duplicates or exact same-style shared segments
+over0.2 m. Compiled primitives differ from source by at most0.067 m.
+
+Limits: no WED launch/pass, no installation, no new simulator evidence and no
+completed final live sweep. Earth Places controls failed after fresh-session
+recovery; blocker screenshot and exact next action saved in airport record.
+The user is the test pilot. 2-candidate is retained; no numbered promotion.
+No controlled before/after speed benchmark or API was developed. SIFT registration
+of overlapping saved views was a task-local efficiency experiment, independently
+checked against native points; it is not an imagery deficiency detector.
+
+Reusable lessons: capture clean reference views with earlier annotations hidden;
+keep geometry-only runway joins separate from observed paint; do not turn dark
+wear into paint; independently check both ends before correcting a whole route.
+Rebuild invalidates build-specific checks. A saved bookmark is not coverage.

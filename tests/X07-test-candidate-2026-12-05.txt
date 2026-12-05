@@ -1,0 +1,29 @@
+X07 continuation — December5, 2026; skill2-candidate
+
+The user designated himself test pilot and authorized Engineer to work through
+the interruption independently. Saved Google Earth Places includes the drawings
+and all14 prepared final-sweep views. A separate backup was verified.
+
+Official WED2.7.2 launched successfully after the user's affirmative reply. No
+airport import or validation completed: the supported desktop runtime disappeared
+from the available tools during interruption. Plugin discovery did not supply a
+restoration action. No alternate UI driver or custom helper was built.
+
+Completed offline review against saved registered reference captures: east apron
+parking/U guide, A/B straights and end loops, central crossing, midfield branch,
+northern B connector, B4 and FBO joins. Same-imagery alignment limits remain.
+This review is distinct from a new live Earth sweep and simulator rendering.
+
+The existing static checks and compiled-coordinate checks support an experimental
+local test. 0.3.0-candidate was installed reversibly while X-Plane was closed;
+all17 installed files matched SHA-256, scenery order was verified, and the0.2
+folder/scenery list were backed up. No simulator launch by Engineer.
+
+Decision: provide the backed-up candidate for the authorized user flight test,
+with WED validation/final live sweep explicitly pending. Do not call the airport
+finished, Gateway-ready or operationally verified. The pilot card specifies
+daytime parking/taxi and night regression using a Skyhawk-sized airplane.
+
+The deficiency and correction records demonstrate improved omission detection
+and reference checking; no controlled efficiency benchmark or full repeatability
+trial was performed. Preserve v1 and keep2-candidate until its claims are met.

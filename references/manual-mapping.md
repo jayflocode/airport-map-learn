@@ -28,6 +28,8 @@ For image-based tracing, use a fixed overhead capture with verified point coordi
 
 Re-establish the transformation after panning, zooming, rotation, resizing or cropping changes its pixel reference. For overlapping captures, check shared ground points before joining traces. Directly located geographic vertices do not need a screenshot transformation.
 
+Capture tracing references with earlier model annotations hidden. Keep a clean reference and a separately labeled implementation overlay; otherwise an old generated line can be mistaken for photographed paint. When a final overlay reveals a systematic shift, test a proposed correction on withheld native points at separated sections before applying it, then rebuild and repeat the affected checks.
+
 If the interface cannot provide trustworthy feature coordinates, record available dimensions and the specific missing positioning step. Do not label a camera-centered estimate or a visually guessed offset as a geographically located trace.
 
 ## Trace physical features separately
@@ -36,7 +38,7 @@ If the interface cannot provide trustworthy feature coordinates, record availabl
 - Guidance: trace centerline branches, their joins and runway entry/exit paths independently of pavement edges. Preserve visible curve tangency and the route each branch serves.
 - Holding and transverse markings: locate endpoints and the full pattern across pavement, with the solid/dashed sides and approach direction recorded. Trace enhanced-centerline extents separately. Classify uncertain patterns before implementing them as runway holds.
 - Runway paint and extensions: locate the observed pattern while preserving published usable runway dimensions. Keep active, faded and unresolved markings distinct.
-- Parking and access: locate supported guides, stop/tie-down references, headings and taxi lanes. State which point defines a stand and the intended aircraft start reference; check access and aircraft footprint as required by the parent skill.
+- Parking and access: locate supported guides, stop/tie-down references, headings and taxi lanes. Follow internal apron guidance from the parking area through its visible transitions to the taxiway; check each route's geometry and intended joins separately from individual stand markings. State which point defines a stand and the intended aircraft start reference; check access and aircraft footprint as required by the parent skill.
 
 Use enough vertices to retain visible shape at the source's useful detail. Avoid excessive precision or nodes that merely follow compression artifacts. Keep measured endpoints and curve constraints available when simplifying geometry.
 
@@ -48,11 +50,15 @@ Repeat a representative width or endpoint measurement to assess selection consis
 
 Judge adequacy against the intended correction: uncertainty must be small enough to distinguish the proposed change. If it is comparable to the discrepancy, seek closer evidence or better controls and leave that placement unresolved. Do not invent a universal tolerance or claim survey accuracy.
 
+Check the implementation against reference points or paint paths selected independently of the generated pavement. Record positional errors and a tolerance justified by reference uncertainty and the discrepancy being repaired. A centerline lying inside its own generated pavement, valid topology, or a duplicate-free build does not establish agreement with the airport. A local alignment adjustment must be checked at both ends and adjoining sections before applying it across a whole route.
+
 Overlay or replot traced geometry against the same reference where supported, identifying annotations as annotations. Check edges, endpoints, curves and cross-section widths. Trace continuous routes through section boundaries to find gaps, overlaps and mismatched joins. Keep source geometry review separate from simulator-rendering verification.
 
 Keep one compact feature record: section/feature ID; reference view and imagery date if known; physical interpretation; coordinate method and controls; vertices or geometry file; dimensions and orientation; uncertainty/check results; unresolved questions; implementation target; current evidence status. Reuse the existing section record rather than creating competing inventories.
 
 For scenery changes, compare implemented geometry and paint at matching close-up and overview scales in the actual loaded simulator. Link that evidence to the same feature record and preserve untested access or aircraft cases. Complete the parent skill's independent final airport-wide sweep.
+
+For each apron's acceptance check, inventory the clearly supported reference features before implementation: internal taxi guides, parking markings, parking positions and access/exit connections. In the existing feature record, pair each with its implemented geometry and matching simulator evidence. Follow the intended path into parking and back to the taxiway, checking visible transitions and representative aircraft turns/clearances. Missing geometry, uncertain reference details or outstanding simulator checks keep that apron incomplete. Counts of parking starts or successful lighting checks do not satisfy this comparison. During the independent final sweep, look directly for reference features absent from the scenery as well as errors in features already implemented.
 
 ## Tool references
 

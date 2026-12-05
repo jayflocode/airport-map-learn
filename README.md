@@ -12,7 +12,12 @@ Demonstrated: saved inspection views, central clarification close-ups, native
 geographic drawing export, length agreement with Pro, and a visual reopening
 check. Repeat-selection consistency and independent absolute alignment remain
 pending. Airport-wide coverage and simulator implementation are incomplete.
-See [the trial standards record](tests/X07-standards-2026-12-03.txt).
+See [the trial standards record](tests/X07-standards-2026-12-03.txt) and the
+[December 4 reference-gate results](tests/X07-reference-gates-2026-12-04.txt).
+The latter records parking/line corrections and successful static checks.
+The [December 5 continuation](tests/X07-test-candidate-2026-12-05.txt) records the
+installed local candidate; WED validation, final live sweep and simulator
+acceptance remain pending. Version2 remains a candidate.
 
 ## Using the skill
 

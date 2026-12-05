@@ -1,0 +1,70 @@
+X07 EAST APRON - USER REFERENCE COMPARISON
+Reported December 3, 2026, America/New_York
+
+User simulator feedback:
+- No nighttime complaints reported.
+- No runway issues recalled.
+- Daytime parking markings near runway 24 appeared absent; other daytime line
+  details were uncertain.
+
+New reference:
+User-supplied aerial screenshot preserved as X07-east-apron-user-reference.png.
+Photography date and exact camera/georeference are not provided. View is oblique.
+It visibly shows T-shaped parking markings, some partially obscured by aircraft,
+and a long internal taxi guide with two rounded bends forming a U-shaped route.
+Aircraft silhouettes are not counted as evidence of additional painted stands.
+
+Installed package / source comparison:
+Version 0.2.0 defines Main east tie-down apron pavement and nine East apron
+parking starts, with headings 240, 150 and 60 degrees in three groups.
+Installed apt.dat contains nine corresponding short straight guide lines.
+The builder generates each guide as a 12 m segment, 9 m behind and 3 m ahead
+of the parking start when it remains on pavement. It does not generate transverse
+T-shaped parking markings. East tie-down apron access has a short centerline;
+the photographed long rounded internal U-shaped guide is not represented by
+the current parking-guide generation.
+Reference source: tools/build.py parking definitions and markings, lines 145-161.
+
+Finding:
+Apron and generic parking exist; detailed photographed paint layout is incomplete.
+This is a source/file comparison supported by the user's simulator observation,
+not a fresh live simulator rendering check. Exact geographic correspondence and
+measurement of every visible line remain pending. The image matches the area
+identified by the user; no pixel-to-geographic fit was performed.
+
+Next correction evidence required:
+Locate this apron in an overhead Pro view, save its bookmark, trace the U-shaped
+guide and clearly supported T markings geographically, verify alignment and
+parking/access clearances, then implement and check them in X-Plane.
+No simulator files were modified during this comparison.
+
+USER CLARIFICATION - FUNCTIONAL IMPORTANCE
+The user identifies the internal line as the guidance route for transitioning
+between parking and the taxi lines. Treat the missing U-shaped guidance as a
+functional parking-access deficiency. Trace its full route, bends and actual
+connections; inspect its relationship to parking guides and maneuvering space.
+Do not assume every stand guide physically joins the line: reproduce the visible
+transitions. Verify representative aircraft clearance and turns in the simulator
+after implementation. Paint alone is not proof of clearance or an AI/ATC network.
+The reusable skill now explicitly checks internal apron guidance separately from
+stand markings. This instruction refinement remains a candidate pending a traced,
+implemented and simulator-tested access route. No new scenery correction is claimed.
+
+APRON ACCEPTANCE CHECK - CURRENT STATUS
+Feature / reference evidence / implementation / simulator evidence
+- Rounded internal U-shaped guide: visible / missing / not checked after correction.
+- T-shaped parking markings: visible, some obscured / missing / not checked after correction.
+- Parking positions/headings: some guides visible / nine generic starts / exact
+  correspondence and representative aircraft maneuvering remain unverified.
+- Apron access: visible / short access centerline exists / complete parking-to-
+  taxiway route and clearance remain unverified.
+Overall apron status: INCOMPLETE.
+
+Prevention refinement:
+The earlier build checked parking-start counts and selected geometry/lighting,
+but did not reconcile every visible apron guidance feature with scenery geometry.
+The skill now requires that comparison before apron completion, plus a route
+review into parking and back out and a final sweep for entirely omitted features.
+This checklist has been applied to the present known gap. Its effectiveness on
+new areas still needs to be demonstrated during continued inspection; no automated
+imagery deficiency detector or completed scenery repair is claimed.
