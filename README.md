@@ -3,6 +3,18 @@
 A Codex skill for inspecting and measuring airport layouts in Google Earth Pro,
 with X-Plane 12 as the current simulator test environment.
 
+## Background and purpose
+
+Jayson (jayflocode) is a **student pilot who has flown at Lake Wales Municipal
+Airport (X07)**. He noticed inaccuracies in its simulator representation and
+initiated the scenery-improvement project. This skill grew from the need for a
+repeatable way to inspect imagery, identify omissions and verify corrections.
+
+His goal is to complete and validate the X07 airport work, then upload the final
+scenery to the **X-Plane Scenery Gateway** so other pilots can benefit from better
+accuracy. The skill remains a version2 candidate; the current local airport build
+has outstanding checks and has not been submitted or accepted by Gateway.
+
 ## Project roles and tools
 
 Developed collaboratively by **Jayson (jayflocode)** and **Engineer, an OpenAI
