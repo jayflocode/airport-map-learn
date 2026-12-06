@@ -3,6 +3,35 @@
 A Codex skill for inspecting and measuring airport layouts in Google Earth Pro,
 with X-Plane 12 as the current simulator test environment.
 
+## Project roles and tools
+
+Developed collaboratively by **Jayson (jayflocode)** and **Engineer, an OpenAI
+Codex coding agent**, using Codex in the Windows desktop workspace.
+
+- **Jayson - project owner and product lead:** identified the accuracy problem,
+  set priorities, supplied observations and simulator feedback, and serves as
+  the test pilot for acceptance of the separate airport candidate.
+- **Engineer / Codex - research and implementation:** investigates, measures,
+  writes and refines the workflow and supporting code, performs technical
+  checks, and records evidence, deficiencies and remaining work.
+
+| Tool | Actual use in the X07 skill trial |
+| --- | --- |
+| OpenAI Codex | Skill authoring/refinement, engineering work, file/command operations and documentation. |
+| Google Earth Pro | Imagery inspection, section bookmarks, geographic measurement and native KML/KMZ drawings. |
+| Windows Computer Use | Operated Google Earth Pro and launched WED while the supported desktop runtime was available. |
+| Python, Shapely and Pillow | Geometry/clearance checks, scenery-generation work and diagnostic reference overlays in the separate airport project. |
+| NumPy and OpenCV | Task-local registration of saved overlapping reference views, checked against native points. |
+| Laminar Research DSFTool | Compilation/round-trip checking of the separate airport candidate. |
+| WorldEditor (WED) 2.7.2 | Launched; airport import and validation remain pending. |
+| X-Plane 12 | Target simulator and user test-pilot environment; no Codex simulator run for the 0.3 candidate. |
+| Git and GitHub | Versioned instructions and trial records; prior skill versions preserved. |
+
+The skill is a reusable instruction package with supporting references. The
+task-local registration experiments and airport builder are separate from a
+future imagery API, which has not been developed. Ownership remains with Jayson
+under this repository's proprietary license.
+
 ## Status
 
 Version **2-candidate**. The preserved Version 1 baseline is tagged `v1`.
