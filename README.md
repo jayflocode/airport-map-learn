@@ -12,7 +12,7 @@ repeatable way to inspect imagery, identify omissions and verify corrections.
 
 His goal is to complete and validate the X07 airport work, then upload the final
 scenery to the **X-Plane Scenery Gateway** so other pilots can benefit from better
-accuracy. The skill remains a version2 candidate; the current local airport build
+accuracy. The skill is now 4-candidate; the scope rules await a live test on one X07 feature; the current local airport build
 has outstanding checks and has not been submitted or accepted by Gateway.
 
 ## Project roles and tools

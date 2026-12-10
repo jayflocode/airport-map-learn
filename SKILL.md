@@ -1,7 +1,7 @@
 ---
 name: airport-map-learn
 metadata:
-  version: "2-candidate"
+  version: "4-candidate"
 description: Inspect and measure airport layouts in Google Earth Pro through five clarification levels and multiple angles to support accurate scenery corrections, especially in X-Plane 12. Cover pavement, markings, parking and access, with a final detailed visual sweep.
 ---
 
@@ -9,9 +9,22 @@ description: Inspect and measure airport layouts in Google Earth Pro through fiv
 
 Learn what physically exists at an airport from aerial imagery to support accurate, lifelike airport corrections, especially in X-Plane 12. The outcome is faithful pavement, markings, parking and usable access; the zoom sequence organizes that work. Follow the user's airport and scope; an example airport is not authorization to modify its scenery. Distinguish a learning/inspection trial from a requested scenery repair and report which was actually completed.
 
+## Project records and preliminary comparison
+
+For a new or resumed airport project, read [Project records and comparison workflow](references/project-records.md). Establish the airport folder, recover existing evidence and coverage, and record the active simulator scenery before repeating inspection. Save native reference/simulator images for offline comparison. Produce a preliminary report with evidence, confidence and repair readiness before implementing discrepancies; an existing adequate report satisfies this step. When asked for a handoff, include the installed skill version and actual applied changes, the current repair/build status, and the next executable action.
+
+## Scope rules
+
+Apply the following scope rules to the overview, five-level sequence, inventory, coverage and final-sweep instructions below and in the referenced workflows.
+
+- **Full survey or rebuild:** retain the whole-airport overview, overlapping sections, five Clarification Actions within each section, saved bookmarks and airport-wide acceptance checks. When resuming, reuse adequate evidence and continue at the first missing view or measurement; do not restart a completed section at Level 1. Keep the full detailed sweep for airport-wide work.
+- **Targeted repair:** start with the existing blueprint, evidence and discrepancy record. Reopen Google Earth Pro only when you can name a missing measurement, unreadable detail or conflicting observation needed for the repair; record that gap and use the saved bookmark closest to it. Verify the changed feature, the complete affected marking pattern, and any affected joins or access paths in the revised simulator build. Report a successfully checked change as a verified repair, not a verified airport. Do not expand it into a new whole-airport survey or sweep.
+
+Accuracy and evidence requirements remain in force within the requested scope. This scope clarification remains a candidate until the new behavior is tested on one X07 feature.
+
 ## Start with the whole airport
 
-Use the **Google Earth Pro desktop application**. If the user has already opened the airport, inspect and reuse that view; otherwise search by name or identifier. Confirm the result and establish an overhead, north-up view showing the entire airport: all runway ends, taxiways, aprons and building areas. This whole-airport overview precedes the five clarification levels.
+For new survey coverage, use the **Google Earth Pro desktop application**; resumed work and targeted repairs follow the scope rules above. If the user has already opened the airport, inspect and reuse that view; otherwise search by name or identifier. Confirm the result and establish an overhead, north-up view showing the entire airport: all runway ends, taxiways, aprons and building areas. This whole-airport overview precedes the five clarification levels.
 
 Use **Google Earth Pro** as the working visual source, including the detailed close-ups, native measurements and saved geographic drawings. Keep the current task explicit: skill testing, airport inspection or authorized simulator corrections. API development remains a separate task. User-supplied screenshots can establish both the target area and the expected detail.
 
@@ -35,7 +48,7 @@ Use the user's terminology: **Clarification 1 Action** through **Clarification 5
 
 The levels describe a progressive inspection sequence, not fixed altitudes, distances or a promised resolution. Match the user's demonstrated detail. Their close-up of intersecting taxiways shows the intended readability: curved guidance lines, pavement borders, transverse markings and painted runway designations can be distinguished.
 
-Apply this sequence across **all sections of the requested airport**. At closer levels, pan through overlapping views until the entire parent section is covered. Follow continuous lines and pavement connections across view boundaries; a single close-up is not coverage of a whole section.
+For a full survey or rebuild, apply this sequence across **all sections of the requested airport**, reusing adequate recorded coverage and resuming at the first gap. For a targeted repair, use existing evidence and inspect only a named gap under the scope rules; do not repeat the five-level sequence for completed coverage. At closer levels, pan through overlapping views until the entire parent section is covered. Follow continuous lines and pavement connections across view boundaries; a single close-up is not coverage of a whole section.
 
 One broad view may support several adjoining sections. Reuse it and document that shared coverage. Record the levels actually inspected and outstanding close-up gaps; do not claim five-level coverage simply because five zoom actions were attempted. Zoom closer to resolve a feature before labeling it unreadable or estimating its shape.
 
@@ -73,7 +86,7 @@ When implementing in X-Plane 12, match ramp-start locations, headings, stand typ
 
 ## Coverage and evidence
 
-Keep a compact section record containing the inspected area, clarification levels and viewing angles covered, reference view/location, observed features and any unresolved details. When comparing or rebuilding, track each discrepancy through correction and visual verification. At the end, reconcile the section index with the whole-airport overview for missing areas. Trace each continuous taxiway and its branches end to end, including joins between sections. Report actual findings plainly.
+Keep a compact section record containing the inspected area, clarification levels and viewing angles covered, reference view/location, observed features and any unresolved details. When comparing or rebuilding, track each discrepancy through correction and visual verification. For airport-wide work, reconcile the section index with the whole-airport overview for missing areas and trace each continuous taxiway and its branches end to end, including joins between sections. For a targeted repair, reconcile the changed feature and affected joins or access paths with its existing record. Report actual findings plainly.
 
 Keep feature status distinct: observed, measured/traced, implemented in a named build, installed and simulator-verified. Link build and installed-file hashes to the checks they actually passed; a rebuild invalidates earlier build-specific approval. Report a staged change as staged, and an installed change as installed. Reserve completion claims for the requested acceptance checks, recording deferred simulator checks explicitly when the user has excluded a simulator run. Seeing a holding bar is not yet a measured replacement location. Record the reference, geometry and target scenery feature together so fixes can be reviewed. In X-Plane work, use appropriate geometry and WorldEditor validation and runtime checks, and report checks that remain outstanding.
 
@@ -85,13 +98,13 @@ If the user requests scenery changes, use the observations to implement correcti
 
 ## Final detailed sweep before finishing
 
-After the implementation pass, make **one additional high-detail sweep of every airport section in Google Earth Pro** before finalizing. Use closer, clearer views than the initial section overview, with Level 5 close-ups wherever needed to read markings. Level 5 is not a zoom ceiling: continue closer and change angle when that resolves a sign, marking or fixture. Cover both runway ends, runway exits and crossings, taxiway junctions, apron connections and joins between inspected sections. Recheck the marking inventory for omissions, misplaced bars, wrong solid/dashed orientation, broken guidance paths, duplicate lines and curves that miss pavement.
+For airport-wide work, retain **one additional high-detail sweep of every airport section in Google Earth Pro** before finalizing (after implementation for a rebuild). For a targeted repair, apply the scope rules above instead of this airport-wide sweep. Use closer, clearer views than the initial section overview, with Level 5 close-ups wherever needed to read markings. Level 5 is not a zoom ceiling: continue closer and change angle when that resolves a sign, marking or fixture. Cover both runway ends, runway exits and crossings, taxiway junctions, apron connections and joins between inspected sections. Recheck the marking inventory for omissions, misplaced bars, wrong solid/dashed orientation, broken guidance paths, duplicate lines and curves that miss pavement.
 
-For scenery changes, compare this final reference sweep against the actual revised airport loaded in the simulator. Confirm that the intended package/version is active and reload or restart as needed so the comparison reflects the installed changes. Verify close-ups as well as the overall layout, and correct and recheck discrepancies found during the sweep. A check of one intersection does not complete the airport-wide review.
+For airport-wide scenery changes, compare this final reference sweep against the actual revised airport loaded in the simulator. Confirm that the intended package/version is active and reload or restart as needed so the comparison reflects the installed changes. Verify close-ups as well as the overall layout, and correct and recheck discrepancies found during the sweep. A check of one intersection does not complete the airport-wide review.
 
-Completion requires every requested section to be accounted for and the final sweep to be recorded. Give a concise list of improvements and any specifically unresolved items. Mark unresolved details as incomplete; preserve the distinction between visible/verified features, measured dimensions and estimates. Images alone do not establish hidden fixtures, exact elevations, or survey-level coordinates.
+Airport-wide completion requires every requested section to be accounted for and the final sweep to be recorded. Targeted repair completion requires revised-build simulator verification of the changed feature and affected joins or access paths; it does not establish airport-wide acceptance. Give a concise list of improvements and any specifically unresolved items. Mark unresolved details as incomplete; preserve the distinction between visible/verified features, measured dimensions and estimates. Images alone do not establish hidden fixtures, exact elevations, or survey-level coordinates.
 
-For an inspection-only trial, review the section record and findings before reporting; identify any incomplete coverage and hand off the correction work explicitly. The post-implementation simulator check and final correction sweep remain required when the scenery is subsequently changed. When asked for a handoff, save a self-contained file with the installed skill location, airport/project paths, current version, completed evidence, unresolved questions and the next concrete actions. Do not present earlier runtime checks as proof of later unimplemented corrections.
+For an inspection-only trial, review the section record and findings before reporting; identify any incomplete coverage and hand off the correction work explicitly. When scenery is subsequently changed, apply the simulator verification and final-sweep requirements for its scope: airport-wide checks for a rebuild, or feature and affected-path checks for a targeted repair. When asked for a handoff, save a self-contained file with the installed skill location, airport/project paths, current version, completed evidence, unresolved questions and the next concrete actions. Do not present earlier runtime checks as proof of later unimplemented corrections.
 
 Show genuine reference and simulator evidence when requested. Identify annotations as annotations and simulations as simulations. A file check or a rendered marking does not prove that its real-world position is correct. Describe a 1:1 representation as the objective; claim completion only to the extent supported by the full coverage and comparison. Record remaining estimates explicitly.
 

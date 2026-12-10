@@ -1,6 +1,6 @@
 # Manual measurement and tracing
 
-Use this procedure to turn Google Earth Pro inspection into geographically located airport geometry with the desktop interface. An API may automate access later; it is not a prerequisite for this workflow. Apply the parent skill's clarification levels, parking requirements, source choice and final sweep.
+Use this procedure to turn Google Earth Pro inspection into geographically located airport geometry with the desktop interface. An API may automate access later; it is not a prerequisite for this workflow. Apply the parent skill's scope rules to its clarification levels, parking requirements, source choice and final sweep. Reuse adequate checked geometry; for a targeted repair, reopen Pro only for a named missing measurement, unreadable detail or conflicting observation, using the closest saved bookmark.
 
 ## Establish the map reference
 
@@ -56,7 +56,7 @@ Overlay or replot traced geometry against the same reference where supported, id
 
 Keep one compact feature record: section/feature ID; reference view and imagery date if known; physical interpretation; coordinate method and controls; vertices or geometry file; dimensions and orientation; uncertainty/check results; unresolved questions; implementation target; current evidence status. Reuse the existing section record rather than creating competing inventories.
 
-For scenery changes, compare implemented geometry and paint at matching close-up and overview scales in the actual loaded simulator. Link that evidence to the same feature record and preserve untested access or aircraft cases. Complete the parent skill's independent final airport-wide sweep.
+For scenery changes, compare implemented geometry and paint at matching close-up and overview scales in the actual loaded simulator. Link that evidence to the same feature record and preserve untested access or aircraft cases. For airport-wide work, complete the parent skill's independent final airport-wide sweep. For a targeted repair, verify the changed feature and affected joins or access paths in the revised simulator build; claim a verified repair only.
 
 For each apron's acceptance check, inventory the clearly supported reference features before implementation: internal taxi guides, parking markings, parking positions and access/exit connections. In the existing feature record, pair each with its implemented geometry and matching simulator evidence. Follow the intended path into parking and back to the taxiway, checking visible transitions and representative aircraft turns/clearances. Missing geometry, uncertain reference details or outstanding simulator checks keep that apron incomplete. Counts of parking starts or successful lighting checks do not satisfy this comparison. During the independent final sweep, look directly for reference features absent from the scenery as well as errors in features already implemented.
 
